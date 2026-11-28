@@ -1,0 +1,14 @@
+{
+  "name": "КҮРТ",
+  "short_name": "КҮРТ",
+  "description": "Командная карточная игра КҮРТ",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b2a20",
+  "theme_color": "#0f3d2e",
+  "lang": "ru",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0f3d2e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>КҮРТ</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Значки мастей: чёткие силуэты, легко отличить даже в мелком размере -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="suit-H" viewBox="0 0 100 100">
+      <path d="M50 92 C22 68 3 50 3 29 C3 14 15 4 29 4 C39 4 46 10 50 19 C54 10 61 4 71 4 C85 4 97 14 97 29 C97 50 78 68 50 92Z"/>
+    </symbol>
+    <symbol id="suit-D" viewBox="0 0 100 100">
+      <path d="M50 1 L90 50 L50 99 L10 50Z"/>
+    </symbol>
+    <symbol id="suit-S" viewBox="0 0 100 100">
+      <path d="M50 2 C40 22 5 38 5 62 C5 77 16 85 29 85 C37 85 43 81 46 76 C45 87 39 93 30 98 L70 98 C61 93 55 87 54 76 C57 81 63 85 71 85 C84 85 95 77 95 62 C95 38 60 22 50 2Z"/>
+    </symbol>
+    <symbol id="suit-C" viewBox="0 0 100 100">
+      <circle cx="50" cy="26" r="22"/>
+      <circle cx="24" cy="60" r="22"/>
+      <circle cx="76" cy="60" r="22"/>
+      <circle cx="50" cy="52" r="12"/>
+      <path d="M45 55 L55 55 L56 78 C58 88 63 93 71 98 L29 98 C37 93 42 88 44 78Z"/>
+    </symbol>
+  </svg>
+  <div id="root"></div>
+  <div id="toasts"></div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  </script>
+</body>
+</html>
